@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "steps": 25,
+  "guidance": 7.5,
+  "scales": [0.0, 0.6, 1.0],
+  "cases": [
+    {"sketch": "lighthouse.png", "prompt": "architectural concept art of a tapered coastal lighthouse, red copper lantern roof, stormy ocean, soft late afternoon sunlight"},
+    {"sketch": "robot.png", "prompt": "studio product photograph of a tiny retro service robot with circular eyes and an antenna, brushed aluminum, coral details, warm neutral backdrop"},
+    {"sketch": "kettle.png", "prompt": "editorial product photo of a round sage ceramic tea kettle, angular spout to the right, dark wooden arch handle, pale stone tabletop, soft window light"}
+  ]
+}
